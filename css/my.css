@@ -1,0 +1,21 @@
+/* Минимум своих стилей: остальное делает Bootstrap */
+body {
+  background-color: #f5f5f5;
+}
+
+/* Логотип в шапке */
+.logo {
+  height: 80px;
+}
+
+/* Фото людей не больше 200px по ширине */
+.person-photo {
+  max-width: 200px;
+}
+
+/* Карточка материала. Чтобы поменять цвет карточек, меняйте background-color */
+.material-card {
+  width: 310px;
+  max-width: 100%;
+  background-color: #ffffff;
+}
