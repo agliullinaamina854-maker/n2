@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" width="160" height="80">
+  <rect x="6" y="14" width="130" height="52" rx="8" fill="none" stroke="#212529" stroke-width="5"/>
+  <rect x="136" y="30" width="14" height="20" rx="3" fill="#212529"/>
+  <rect x="14" y="22" width="70" height="36" rx="4" fill="#0d6efd"/>
+  <text x="97" y="49" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#212529">Na</text>
+  <text x="123" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#212529">+</text>
+</svg>
