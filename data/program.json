@@ -1,0 +1,29 @@
+{
+  "program": {
+    "title": "Химия новых материалов",
+    "format": "Бакалавриат НИУ ВШЭ, очная форма, 4 года",
+    "description": "Программа готовит специалистов, которые умеют разрабатывать новые материалы для энергетики, электроники и экологии. Студенты изучают химию, физику и математику и с первого курса участвуют в научной работе в институтах РАН: ИОНХ им. Курнакова и ФИЦ проблем химической физики и медицинской химии.",
+    "site": "https://www.hse.ru/ba/materials/"
+  },
+  "student": {
+    "fio": "Аглиуллина Амина Фанилевна",
+    "email": "amfaagliullina@edu.hse.ru",
+    "photo": "images/student.jpg",
+    "kr1": "https://github.com/vmarshirov/g06u28/tree/main/task_01",
+    "kr2": "https://agliullinaamina854-maker.github.io/n2/"
+  },
+  "head": {
+    "fio": "Стенина Ирина Александровна",
+    "role": "Академический руководитель программы",
+    "email": "i.stenina@hse.ru",
+    "photo": "https://www.hse.ru/org/persons/cimage/516394764",
+    "page": "https://www.hse.ru/org/persons/516394764"
+  },
+  "manager": {
+    "fio": "Алов Александр Владимирович",
+    "role": "Менеджер программы",
+    "email": "a.a.alov@hse.ru",
+    "photo": "https://www.hse.ru/org/persons/cimage/14245319",
+    "page": "https://www.hse.ru/org/persons/14245319/"
+  }
+}
