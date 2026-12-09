@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<!-- Адаптивность: ширина страницы = ширине экрана устройства -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Материалы — Натрий-ионные аккумуляторы</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="./css/my.css">
+</head>
+<body>
+<div class="container">
+
+<!-- ШАПКА (одинакова на всех страницах) -->
+<header class="card">
+<div class="card-body d-flex align-items-center">
+<img class="logo" src="./images/logo.svg" alt="Логотип">
+<h5 class="ms-3 mb-0">Натрий-ионные аккумуляторы</h5>
+</div>
+</header>
+
+<!-- НАВИГАЦИЯ (одинакова на всех страницах). На узком экране сворачивается в кнопку.
+     Класс active выделяет текущую страницу -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+<div class="container justify-content-center">
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Открыть меню">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarContent">
+<ul class="navbar-nav me-auto mb-2 justify-content-center">
+<li class="nav-item"><a class="nav-link" href="./index.html">Главная</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="./materials.html">Материалы</a></li>
+<li class="nav-item"><a class="nav-link" href="./form.html">Отзыв</a></li>
+<li class="nav-item"><a class="nav-link" href="./program.html">Я и моя образовательная программа</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- начало уникального содержания страницы -->
+<main class="card-body">
+<h5 class="card-title text-center" id="top_of_page">Материалы</h5>
+
+<a class="card-link" href="#section_1">Раздел 1</a>
+<a class="card-link" href="#section_2">Раздел 2</a>
+
+<h6 class="card-subtitle mt-3" id="section_1">Раздел 1. О странице</h6>
+<p class="card-text">Ниже собраны материалы для натрий-ионных аккумуляторов: катодные, анодные и другие </p>
+<p class="card-text">В настоящее время в качестве катода используют вещества, в которых могут протекать многоэлектронные ОВР</p>
+<p class="card-text">Анодный материал в основном состоит из твердого углерода</p>
+<a class="card-link" href="#top_of_page">К началу страницы</a>
+
+<h6 class="card-subtitle mt-3 mb-3" id="section_2">Раздел 2. Список материалов</h6>
+
+<!-- Сортировка: при выборе переключателя вызывается функция showMaterials() из js/materials.js -->
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" id="sort_title" name="sort" checked onchange="showMaterials()">
+<label class="form-check-label" for="sort_title">по названию</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" id="sort_capacity" name="sort" onchange="showMaterials()">
+<label class="form-check-label" for="sort_capacity">по ёмкости</label>
+</div>
+
+<!-- Поиск: при вводе каждой буквы вызывается showMaterials() -->
+<div class="mt-2 mb-3">
+<input class="form-control" type="text" id="search" placeholder="Поиск по названию, формуле, роли, описанию" oninput="showMaterials()">
+</div>
+
+<!-- Корзина: форма отправляет отмеченные материалы на сайт поисковика (в новой вкладке).
+     Скрытое поле q задаёт текст, который появится в строке поиска -->
+<form action="https://www.bing.com/search" method="get" target="_blank">
+<input type="hidden" name="q" value="натрий-ионные аккумуляторы материалы">
+
+<!-- Сюда JavaScript добавит карточки. Карточки переносятся на следующую строку (flex-wrap) -->
+<ul class="d-flex flex-row justify-content-around flex-wrap bg-light list-unstyled" id="node_for_insert"></ul>
+
+<button class="btn btn-primary" type="submit">В корзину</button>
+</form>
+<a class="card-link" href="#top_of_page">К началу страницы</a>
+</main>
+<!-- окончание уникального содержания страницы -->
+
+<!-- ПОДВАЛ (одинаков на всех страницах) -->
+<footer class="card">
+<div class="card-body">
+Аглиуллина А. Ф., 2026. Контрольная работа 2
+</div>
+</footer>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/materials.js"></script>
+
+</body>
+</html>
